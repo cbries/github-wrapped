@@ -67,7 +67,7 @@ Explore [all style samples](examples/README.md#synthetic-style-specimens) or [co
 /github-wrapped 2026 Theme=space Share=linkedin Slides=4
 ```
 
-Get four illustrated 4:5 pages in a swipeable PDF, plus copy-ready post text with paragraph breaks, hashtags, and an AI-image disclosure. That’s **four image calls**, one per page. Each page is a self-contained scene; the agent checks for unwanted objects crossing its edges and flags any unresolved problems. You review the result and upload it yourself; nothing is posted automatically. For a single portrait image and post instead, set `Slides=1`.
+Get four illustrated 4:5 pages in a swipeable PDF, plus a copy-ready post with a prose review, verified shareable highlights and an explanation of each picture. The post includes paragraph breaks, hashtags, and an AI-image disclosure; it defaults to German, or use `Language=English` for English. That’s **four image calls**, one per page. Each page is a self-contained scene; the agent checks for unwanted objects crossing its edges and flags any unresolved problems. You review the result and upload it yourself; nothing is posted automatically. For a single portrait image and post instead, set `Slides=1`.
 
 [Carousel format, costs, and export details](references/social-sharing.md) · [All options, including repository filters](SKILL.md)
 

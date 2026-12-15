@@ -67,7 +67,7 @@ Hier kannst du [alle Zeichenstile ansehen](examples/README.md#synthetic-style-sp
 /github-wrapped 2026 Thema=space Share=linkedin Slides=4
 ```
 
-Du bekommst vier illustrierte Seiten im Format 4:5 als wischbares PDF. Dazu gibt’s den Beitragstext zum Kopieren, mit Absätzen, Hashtags und einem Hinweis auf die KI-generierten Bilder. Das sind **vier Bildaufrufe**, einer pro Seite. Jede Seite zeigt eine eigenständige Szene; der Agent prüft die Ränder auf unerwünschte angeschnittene Verbindungen und meldet ungelöste Probleme. Du prüfst den Beitrag und lädst ihn selbst hoch; nichts wird automatisch veröffentlicht. Für ein einzelnes Hochformatbild samt Text genügt `Slides=1`.
+Du bekommst vier illustrierte Seiten im Format 4:5 als wischbares PDF. Dazu gibt’s einen Beitragstext zum Kopieren: mit einem persönlichen Rückblick, belegten und teilbaren Highlights, einer Erklärung zu jedem Bild, Absätzen, Hashtags und einem Hinweis auf die KI-generierten Bilder. Der Beitrag ist standardmäßig auf Deutsch; mit `Sprache=Englisch` erhältst du ihn auf Englisch. Das sind **vier Bildaufrufe**, einer pro Seite. Jede Seite zeigt eine eigenständige Szene; der Agent prüft die Ränder auf unerwünschte angeschnittene Verbindungen und meldet ungelöste Probleme. Du prüfst den Beitrag und lädst ihn selbst hoch; nichts wird automatisch veröffentlicht. Für ein einzelnes Hochformatbild samt Text genügt `Slides=1`.
 
 [Karussellformat, Kosten und Export](references/social-sharing.md) · [Alle Optionen einschließlich Repository-Filtern](SKILL.md)
 
