@@ -1,3 +1,7 @@
+<p>
+  <img src=".github/social-preview.jpg" width="100%" alt="GitHub Wrapped, an agent skill that turns your GitHub year into a hidden-object world: a tiny explorer and a robot ride a glowing orange rail across floating islands with a workshop, a greenhouse, and an observatory at dusk">
+</p>
+
 # GitHub Wrapped 🎨
 
 **Your year on GitHub as a hidden-object illustration.** GitHub Wrapped is a skill for your AI coding agent. Instead of counting commits, it turns contributions you actually made into scenes you can explore. Worked on CI? Look for a little parcel being built, tested, and waved through to release.
@@ -10,7 +14,7 @@
   <a href="#workshop-in-watercolor"><img src="examples/styles/watercolor.jpg" width="32%" alt="Watercolor: the same mechanic, robot, and snow-covered bridge painted in soft washes"></a>
 </p>
 
-*Pick a picture to jump to its command. These are AI-generated previews of fictional scenes, not anyone’s contribution history.*
+*Pick a picture to jump to its command. The banner and these previews are AI-generated illustrations of fictional scenes, not anyone’s contribution history.*
 
 ## Try it now
 
@@ -63,7 +67,7 @@ Explore [all style samples](examples/README.md#synthetic-style-specimens) or [co
 /github-wrapped 2026 Theme=space Share=linkedin Slides=4
 ```
 
-Get four illustrated 4:5 pages in a swipeable PDF, plus copy-ready post text with paragraph breaks, hashtags, and an AI-image disclosure. That’s **four image calls**, one per page. The agent checks the joins and flags a draft if they don’t line up. You review the result and upload it yourself; nothing is posted automatically. For a single portrait image and post instead, set `Slides=1`.
+Get four illustrated 4:5 pages in a swipeable PDF, plus a copy-ready post with a prose review, verified shareable highlights and an explanation of each picture. The post includes paragraph breaks, hashtags, and an AI-image disclosure; it defaults to German, or use `Language=English` for English. That’s **four image calls**, one per page. Each page is a self-contained scene; the agent checks for unwanted objects crossing its edges and flags any unresolved problems. You review the result and upload it yourself; nothing is posted automatically. For a single portrait image and post instead, set `Slides=1`.
 
 [Carousel format, costs, and export details](references/social-sharing.md) · [All options, including repository filters](SKILL.md)
 

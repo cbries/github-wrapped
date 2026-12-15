@@ -1,3 +1,7 @@
+<p>
+  <img src=".github/social-preview.jpg" width="100%" alt="GitHub Wrapped, ein Agent Skill, der dein GitHub-Jahr als Wimmelbild erzählt: Eine kleine Figur und ein Roboter fahren auf einer leuchtenden orangen Schiene über schwebende Inseln mit Werkstatt, Gewächshaus und Sternwarte im Abendlicht">
+</p>
+
 # GitHub Wrapped 🎨
 
 **Dein GitHub-Jahr als Wimmelbild.** GitHub Wrapped ist ein Skill für deinen KI-Coding-Agenten. Statt Commits zu zählen, erzählt er in kleinen Szenen, woran du tatsächlich gearbeitet hast. Du hast an der CI-Pipeline geschraubt? Dann fährt in deiner Werkstatt vielleicht ein Päckchen durch die Prüfstation und bekommt die Freigabe zur Auslieferung.
@@ -10,7 +14,7 @@
   <a href="#werkstatt-in-aquarell"><img src="examples/styles/watercolor.jpg" width="32%" alt="Aquarell: Dieselbe Szene mit Figur, Roboter und verschneiter Brücke in weichen Wasserfarben"></a>
 </p>
 
-*Klick auf ein Bild, um zum passenden Aufruf zu springen. Die KI-generierten Vorschauen zeigen fiktive Szenen, keine persönliche GitHub-Historie.*
+*Klick auf ein Bild, um zum passenden Aufruf zu springen. Banner und Vorschauen sind KI-generierte Illustrationen fiktiver Szenen, keine persönliche GitHub-Historie.*
 
 ## Jetzt ausprobieren
 
@@ -63,7 +67,7 @@ Hier kannst du [alle Zeichenstile ansehen](examples/README.md#synthetic-style-sp
 /github-wrapped 2026 Thema=space Share=linkedin Slides=4
 ```
 
-Du bekommst vier illustrierte Seiten im Format 4:5 als wischbares PDF. Dazu gibt’s den Beitragstext zum Kopieren, mit Absätzen, Hashtags und einem Hinweis auf die KI-generierten Bilder. Das sind **vier Bildaufrufe**, einer pro Seite. Passen die Übergänge nicht, kennzeichnet der Agent das Ergebnis als Entwurf. Du prüfst den Beitrag und lädst ihn selbst hoch; nichts wird automatisch veröffentlicht. Für ein einzelnes Hochformatbild samt Text genügt `Slides=1`.
+Du bekommst vier illustrierte Seiten im Format 4:5 als wischbares PDF. Dazu gibt’s einen Beitragstext zum Kopieren: mit einem persönlichen Rückblick, belegten und teilbaren Highlights, einer Erklärung zu jedem Bild, Absätzen, Hashtags und einem Hinweis auf die KI-generierten Bilder. Der Beitrag ist standardmäßig auf Deutsch; mit `Sprache=Englisch` erhältst du ihn auf Englisch. Das sind **vier Bildaufrufe**, einer pro Seite. Jede Seite zeigt eine eigenständige Szene; der Agent prüft die Ränder auf unerwünschte angeschnittene Verbindungen und meldet ungelöste Probleme. Du prüfst den Beitrag und lädst ihn selbst hoch; nichts wird automatisch veröffentlicht. Für ein einzelnes Hochformatbild samt Text genügt `Slides=1`.
 
 [Karussellformat, Kosten und Export](references/social-sharing.md) · [Alle Optionen einschließlich Repository-Filtern](SKILL.md)
 
