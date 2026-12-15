@@ -1,166 +1,109 @@
 # GitHub Wrapped 🎨
 
-**Dein Code. Dein Jahr. Deine Geschichte.**
+**Dein GitHub-Jahr als Wimmelbild.** GitHub Wrapped ist ein Skill für deinen KI-Coding-Agenten. Statt Commits zu zählen, erzählt er in kleinen Szenen, woran du tatsächlich gearbeitet hast. Du hast an der CI-Pipeline geschraubt? Dann fährt in deiner Werkstatt vielleicht ein Päckchen durch die Prüfstation und bekommt die Freigabe zur Auslieferung.
 
-Verwandle deine GitHub-Historie mit einem Prompt in eine persönliche, illustrierte Welt.
+[Jetzt ausprobieren](#jetzt-ausprobieren) · [14 Stile und 7 Bildwelten entdecken](examples/README.md) · [English](README.md)
+
+<p>
+  <a href="#weltraum-in-3d"><img src="examples/themes/space.jpg" width="32%" alt="Eine kleine Raumfahrerin und ein Roboter zwischen Asteroidenwerkstatt, Sternwarte und Ringplanet"></a>
+  <a href="#werkstatt-in-pixelart"><img src="examples/styles/pixel.jpg" width="32%" alt="Pixelart: Auf einer verschneiten Steinbrücke reicht ein Roboter einer Figur einen Schraubenschlüssel"></a>
+  <a href="#werkstatt-in-aquarell"><img src="examples/styles/watercolor.jpg" width="32%" alt="Aquarell: Dieselbe Szene mit Figur, Roboter und verschneiter Brücke in weichen Wasserfarben"></a>
+</p>
+
+*Klick auf ein Bild, um zum passenden Aufruf zu springen. Die KI-generierten Vorschauen zeigen fiktive Szenen, keine persönliche GitHub-Historie.*
 
 ## Jetzt ausprobieren
 
-Kopiere diesen Prompt in einen AI-Agenten, der dieses öffentliche GitHub-Repository lesen kann:
-
-```text
-Erstelle mein persönliches GitHub Wrapped für das laufende Jahr mit dem Skill
-unter https://github.com/cbries/github-wrapped.
-
-Lies SKILL.md und alle dort benötigten Referenzen vom aktuellen Default-Branch
-und verwende für alle Dateien denselben Commit-Stand. Prüfe deine tatsächlich
-verfügbaren GitHub-, Datenschutz-, Bildgenerierungs-, Vorschau- und
-Exportmöglichkeiten und befolge dann den Skill. Beziehe alle Repositories ein,
-die ich analysieren lassen darf, einschließlich privater und Organisations-
-Repositories, sofern die Umgebung eine sichere Verarbeitung erlaubt.
-Installiere nichts, klone das Repository nicht, gib keine privaten Details
-preis und veröffentliche das Ergebnis nicht. Falls der sichere Zugriff auf
-Skill oder private Daten nicht möglich ist, erkläre die Einschränkung und
-biete ZIP- oder manuelle Nutzung an.
-```
-
-Der Agent benötigt einen verfügbaren Weg, GitHub-Dateien zu lesen. Repository-Zugriff und native Bildgenerierung hängen vom Agenten, Konto, den Organisationsrichtlinien und freigeschalteten Werkzeugen ab; dieses Projekt stellt sie nicht bereit.
-
-## Was ist GitHub Wrapped?
-
-GitHub Wrapped verwandelt belegte Beiträge an eigener Software in eine zusammenhängende, humorvolle und detailreiche Illustration. Statt eines Statistik-Dashboards gibt es eine verbundene Miniaturwelt mit Jahreszeiten, kleinen technischen Geschichten, Running Gags und einem versteckten Suchobjekt.
-
-Der Skill bezieht private Daten nur ein, wenn deine Umgebung deren Nutzung erlaubt und sicher verarbeiten kann. An das Bildmodell wird ausschließlich eine anonymisierte Szenenbeschreibung übergeben. Nicht belegte Ereignisse werden nicht erfunden.
-
-## Schnellstart
-
-### Ohne Installation
-
-Nutze den Prompt oben in einem Agenten mit autorisiertem Repository-Lesezugriff. Kein Klon, Konto, Backend, Datenbank, Docker, Python, npm oder eigener Dienst ist erforderlich.
-
-### Installation mit einem Agenten
-
-Kopiere diesen Prompt in deinen Agenten:
-
-```text
-Installiere den GitHub-Wrapped-Agent-Skill für deine aktuelle Umgebung aus
-https://github.com/cbries/github-wrapped.
-
-Prüfe zuerst Repository und aktuellen Default-Branch. Lies SKILL.md und alle
-referenzierten Dateien aus demselben Commit. Ermittle das passende persönliche
-Skill-Verzeichnis dieses Agenten und installiere ausschließlich den Skill samt
-benötigter Referenzen. Schütze vorhandene Dateien und Anpassungen; überschreibe
-keine Konflikte und ändere weder andere Projekte noch globale Konfigurationen.
-Prüfe alle installierten Referenzen und nenne den passenden Aufruf. Führe keine
-ungeprüften fremden Installationsskripte aus und fordere keine
-Administratorrechte an.
-```
-
-### Manuelle Installation
-
-Lade die ZIP-Datei des Repositories herunter und kopiere den vollständigen Skill-Inhalt (`SKILL.md`, `references/` und `agents/`) in das passende persönliche Skill-Verzeichnis. Alternativ kannst du die optionalen Installer prüfen und ausführen:
-
-```sh
-bash scripts/install.sh --target copilot
-bash scripts/install.sh --target claude
-bash scripts/install.sh --target codex
-bash scripts/install.sh --all
-```
-
-PowerShell:
-
-```powershell
-.\scripts\install.ps1 -Target copilot
-.\scripts\install.ps1 -All
-```
-
-Die Installer sind optional, ändern keine Shell-Profile und benötigen keine erhöhten Rechte. Vor der Nutzung bitte [Installations- und Deinstallationsverhalten](scripts/README.md) lesen. `--dry-run` (`-DryRun`) zeigt geplante Änderungen; Updates benötigen `--update` (`-Update`). Für die Deinstallation gibt es `scripts/uninstall.sh` und `scripts/uninstall.ps1`.
-
-## Beispielgalerie
-
-Die Galerie in [`examples/`](examples/) enthält synthetische Stilproben, keine personalisierten GitHub-Wrapped-Ergebnisse, und erklärt, wie echte, freigegebene Arbeiten beigesteuert werden können.
-
-## Ablauf
-
-1. Der Agent prüft tatsächlich verfügbare Werkzeuge, Freigaben, Datenschutzgrenzen und Ausgabemöglichkeiten.
-2. Er inventarisiert zugängliche Repositories und prüft die Abdeckung, bevor er belegte persönliche Beiträge auswählt.
-3. Sichere, anonymisierte Fakten werden in eine verbundene Bildgeschichte übertragen.
-4. Falls ein erlaubtes Bildwerkzeug verfügbar ist, wird eine Illustration erzeugt. Andernfalls gilt der ausdrücklich dokumentierte Fallback.
-5. Der Agent nennt Datenlücken ehrlich und speichert keine Daten auf Projektservern.
-
-Der Agent führt keinen Code aus den analysierten Repositories aus, verändert keine GitHub-Daten und veröffentlicht kein Bild.
-
-## Unterstützte AI-Agenten
-
-Der Skill folgt dem offenen [Agent-Skills-Standard](https://agentskills.io/specification). Ein unterstütztes Format garantiert **weder** GitHub-Zugriff noch ein Bildwerkzeug.
-
-| Umgebung | Skill-Format / persönlicher Pfad | GitHub-Analyse | Native Bildgenerierung | Prompt-Fallback |
-|---|---|---|---|---|
-| GitHub Copilot in VS Code | Unterstützt; `~/.copilot/skills/` | Autorisierte GitHub-Verbindung/Werkzeug erforderlich | Abhängig von aktivierten Agent-Werkzeugen | Ja |
-| GitHub Copilot CLI | Unterstützt; `~/.copilot/skills/` | Autorisierter CLI-/MCP-Zugriff erforderlich | Abhängig von aktivierten Werkzeugen | Ja |
-| Claude Code | Unterstützt; `~/.claude/skills/` | Konfigurierte autorisierte Werkzeuge erforderlich | Abhängig von aktivierten Werkzeugen | Ja |
-| OpenAI Codex CLI / IDE | Unterstützt; `~/.agents/skills/` | Konfigurierte autorisierte Werkzeuge erforderlich | Abhängig von aktivierten Werkzeugen | Ja |
-| Cursor | Import und Aufruf von Skills dokumentiert; siehe [Cursor-Dokumentation](https://cursor.com/docs/agent/prompting). Globaler Installationspfad und vollständiges Laden der Referenzen sind hier nicht verifiziert. | Abhängig vom eingerichteten Zugriff | Abhängig von aktivierten Werkzeugen | Ja |
-| Andere Agent-Skills-Clients | Nur Formatkompatibilität; nicht einzeln getestet | Clientabhängig | Clientabhängig | Ja |
-
-Unterstützte Skill-Verzeichnisse und Syntax können sich ändern. Bitte die aktuelle offizielle [VS-Code-Referenz](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference), [GitHub-Copilot-CLI-Anleitung](https://docs.github.com/copilot/how-tos/copilot-cli/customize-copilot/add-skills), [Claude-Code-Anleitung](https://code.claude.com/docs/en/skills), [Codex-Anleitung](https://developers.openai.com/codex/skills/) oder Dokumentation deines Agenten prüfen. In VS Code, Copilot CLI, Claude Code und Cursor: `/github-wrapped`; in Codex: `$github-wrapped`. Sonst den Prompt für die Installation ohne Einrichtung verwenden.
-
-## Nutzung und Parameter
+**Skill schon installiert?** Gib im Chat deines Agenten diesen Aufruf ein, nicht im Terminal (in Codex: `$github-wrapped`):
 
 ```text
 /github-wrapped
-/github-wrapped 2026
-/github-wrapped 2026 Scope=all Style=3d Format=16:9
-/github-wrapped 2026 Scope=org Organizations=org-a,org-b Exclude=org-a/demo
-/github-wrapped 2026 Scope=workspace Style=comic Seasons=false
-/github-wrapped 2026 Thema=space Stil=3d
-/github-wrapped 2026 Share=linkedin
-/github-wrapped 2026 Output=carousel Slides=5
 ```
 
-Standardmäßig gilt das aktuelle Kalenderjahr bis heute, alle autorisierten Repositories, eine 3D-Wimmelbildwelt im Format 16:9, hoher Detailgrad, aktivierte Jahreszeiten und Humor, strikter Datenschutz sowie automatische Sprach-, Render- und Ausgabewahl. Alle Parameter sind optional; deutsche und englische Namen werden verstanden.
+Ohne weitere Angaben entsteht ein 3D-Wimmelbild im Format 16:9 für das laufende Jahr bis heute. Der Agent berücksichtigt alle Repositories, die du analysieren lassen darfst, und nennt Lücken in der Abdeckung. Bei verfügbarem Dateiexport findest du das Ergebnis unter `~/GitHub-Wrapped/<Jahr>/`.
 
-Alle Optionen und 14 Stile – 3D, Comic, Isometrie, Pixel, Aquarell, Blueprint, Retro, Cyberpunk, Weihnachten, Miniatur, Knetmasse, Skizze, Fantasy und Steampunk – stehen in der [SKILL.md](SKILL.md) und den verlinkten Referenzen. Beim Stilwechsel bleibt die Geschichte erhalten.
+**Ohne Installation:** Kopiere diesen Prompt in einen Agenten, der das öffentliche Repo lesen kann:
 
-Mit `Thema` lässt sich die Bildwelt getrennt vom Stil wählen: `workshop`, `space`, `city`, `garden`, `harbor`, `fantasy-expedition` oder `creative-campus`; `auto` wählt anhand belegter Themen eine passende Kulisse. Das Thema ändert nicht den Zeichenstil oder die Fakten. Eine [Schnellansicht der synthetischen Themenbeispiele](examples/README.md#synthetic-theme-worlds) zeigt die Möglichkeiten.
+```text
+Erstelle mein GitHub Wrapped für das laufende Jahr mit https://github.com/cbries/github-wrapped.
+Lies SKILL.md und die benötigten Referenzen aus demselben Commit des Default-Branches.
+Nutze nur freigegebene Daten, die du sicher verarbeiten kannst. Nichts installieren, klonen oder veröffentlichen.
+Nenne Zugriffslücken. Hast du kein Bildwerkzeug, gib mir den fertigen Bildprompt.
+```
 
-### Teilen auf LinkedIn
+Der Skill liefert die Anleitung, nicht den GitHub-Zugang oder das Bildmodell. Beim Rendern können KI-Credits deines Anbieters anfallen. Zum Ausprobieren ohne Bildaufruf und ohne GitHub-Abfrage nutze im lokalen Repository `/github-wrapped Scope=workspace Render=prompt`.
 
-Ein Wimmelbild im Format 16:9 wird im LinkedIn-Feed zur kleinen Karte: Route, Jahresschild und die großen Pointen bleiben erkennbar, kleine Szenen und das Suchobjekt nicht. Für einen wischbaren Beitrag erzählt `Share=linkedin` (oder `Output=carousel` bzw. `Karussell`) das Jahr deshalb als Panorama von links nach rechts: `Slides` (Standard 4, eine je Quartal) einzeln gerenderte 4:5-Folien entlang einer durchgehenden Route, zusammengesetzt zu einem PDF mit 1080 × 1350 px je Seite. Es ist kein hineingezoomtes Bild in Kacheln. `Slides=1` liefert ein einzelnes 4:5-Bild.
+## Drei Beispiele zum Nachmachen
 
-Ein LinkedIn-Karussell ist ein als Dokument-Beitrag hochgeladenes PDF; eine Sonderfunktion ist nicht nötig. Das Panorama braucht einen Bildaufruf je Folie und kann daher mehr AI-Credits verbrauchen als ein einzelnes Bild. Der Skill veröffentlicht nie etwas. Details, Grenzen und Quellen: [Social Sharing](references/social-sharing.md).
+`Thema` bestimmt, **wo die Geschichte spielt**. `Stil` bestimmt, **wie sie gezeichnet wird**. In der zweiten und dritten Vorschau reicht der Roboter denselben Schraubenschlüssel – einmal in Pixeln, einmal in Aquarell. Die Aufrufe übertragen den jeweiligen Look auf *dein* Jahr, statt das Beispielbild zu kopieren.
 
-Dazu liefert der Skill einen kopierfertigen LinkedIn-Post mit Hashtags und einem Hinweis auf KI-generierte Bilder. Er prüft jede Karussell-Naht auf Position und Richtung; unabhängig generierte Folien können diese Prüfung dennoch verfehlen und werden dann als Entwurf statt als nahtlos ausgewiesen.
+### Weltraum in 3D
 
-## Datenschutz
+```text
+/github-wrapped 2026 Thema=space Stil=3d Format=1:1
+```
 
-Dieses Projekt hat weder Benutzerkonto, Backend, Telemetrie, Analytics noch einen eigenen Netzwerkdienst. Es speichert keine API-Schlüssel. Repository-Daten unterliegen den Verarbeitungsbedingungen deines AI-Anbieters und der verwendeten Werkzeuge; Cloud-Inferenz kann Prompts an den Anbieter übermitteln. Private und Organisationsdaten dürfen nur verarbeitet werden, wenn deine Umgebung dies erlaubt und einen sicheren Weg bereitstellt. Details stehen in [PRIVACY.md](PRIVACY.md). Es wird keine pauschale Rechts- oder DSGVO-Konformität zugesichert.
+### Werkstatt in Pixelart
 
-## Voraussetzungen und AI-Kosten
+```text
+/github-wrapped 2026 Thema=workshop Stil=pixel Format=1:1
+```
 
-- Ein Agent mit Agent-Skills-Unterstützung oder die Möglichkeit, die Markdown-Anweisungen zu lesen und zu befolgen.
-- Autorisierter Zugriff auf die zu analysierenden Repositories.
-- Für eine fertige Illustration ein aktiviertes Bildgenerierungswerkzeug; andernfalls die explizite Prompt-Only-Option.
-- Optionaler Installer: Bash unter Linux/macOS oder PowerShell unter Windows.
+### Werkstatt in Aquarell
 
-Bildgenerierung kann kostenpflichtige AI-Credits verbrauchen oder den Limits deines Anbieters unterliegen. Bitte vor dem Rendern die Preise prüfen.
+```text
+/github-wrapped 2026 Thema=workshop Stil=watercolor Format=1:1
+```
 
-## Fehlerbehebung
+Hier kannst du [alle Zeichenstile ansehen](examples/README.md#synthetic-style-specimens) oder [die sieben Bildwelten nebeneinander vergleichen](examples/README.md#synthetic-theme-worlds). Ohne Jahreszahl gilt das laufende Jahr. Mit `Thema=auto` wählt der Agent eine Kulisse, die zu deiner Arbeit passt.
 
-- **Skill wird nicht angezeigt:** Prüfe den Ordnernamen `github-wrapped`, die Dateien `SKILL.md` und `references/` sowie die Unterstützung deines Clients. Lade Skills wie in der Client-Dokumentation beschrieben neu.
-- **Private oder Organisations-Repositories fehlen:** Prüfe Konto, Repository-Berechtigungen, Organisations-SSO/App-Freigaben, Pagination und API-Limits. Der Agent muss fehlende Abdeckung nennen; ein rein öffentliches Ergebnis belegt nicht, dass keine privaten Repositories existieren.
-- **Kein Bild:** Native Bildgenerierung ist nicht enthalten oder garantiert. Nutze den Prompt-Fallback; eine generische Grafik ist kein Ersatz.
-- **Installer lehnt ein vorhandenes Ziel ab:** Er schützt unbekannte oder angepasste Installationen. Prüfe und sichere den Inhalt selbst oder verwende die vorgesehene Update-Option.
-- **Nach Deinstallation bleiben Dateien:** Sobald eine verwaltete Datei geändert wurde, bleibt die gesamte Installation absichtlich erhalten; nicht verwaltete Dateien werden ebenfalls bewahrt. Siehe die [Installer-Dokumentation](scripts/README.md).
+## Teilen auf LinkedIn
 
-## Mitwirken
+```text
+/github-wrapped 2026 Thema=space Share=linkedin Slides=4
+```
 
-Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Bitte keine privaten Daten, Kundendetails oder nicht freigegebene Bilder einreichen.
+Du bekommst vier illustrierte Seiten im Format 4:5 als wischbares PDF. Dazu gibt’s den Beitragstext zum Kopieren, mit Absätzen, Hashtags und einem Hinweis auf die KI-generierten Bilder. Das sind **vier Bildaufrufe**, einer pro Seite. Passen die Übergänge nicht, kennzeichnet der Agent das Ergebnis als Entwurf. Du prüfst den Beitrag und lädst ihn selbst hoch; nichts wird automatisch veröffentlicht. Für ein einzelnes Hochformatbild samt Text genügt `Slides=1`.
 
-## Sponsoring
+[Karussellformat, Kosten und Export](references/social-sharing.md) · [Alle Optionen einschließlich Repository-Filtern](SKILL.md)
 
-Wenn dir dein illustrierter Jahresrückblick gefällt, kannst du [das Projekt über GitHub Sponsors unterstützen](https://github.com/sponsors/cbries).
+## Dauerhaft installieren
 
-## Lizenz
+Wenn du den Skill öfter nutzen möchtest, lade das Repository als ZIP herunter und entpacke es. Lies die [Installer-Anleitung](scripts/README.md) und führe im entpackten Hauptverzeichnis den Befehl für deine Plattform aus. Für Copilot:
 
-MIT. Siehe [LICENSE](LICENSE).
+```sh
+bash scripts/install.sh --target copilot
+```
+
+```powershell
+.\scripts\install.ps1 -Target copilot
+```
+
+Für Claude Code oder Codex ersetze `copilot` durch `claude` oder `codex`. `--dry-run` (PowerShell: `-DryRun`) zeigt die geplanten Änderungen. Administratorrechte oder Änderungen am Shell-Profil sind nicht nötig.
+
+<details>
+<summary>Weitere Installationswege und unterstützte Agenten</summary>
+
+- **Manuell installieren:** Kopiere `SKILL.md`, `references/` und `agents/` in einen persönlichen Skill-Ordner namens `github-wrapped`. Für [Copilot in VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) und die [Copilot CLI](https://docs.github.com/copilot/how-tos/copilot-cli/customize-copilot/add-skills) liegt er unter `~/.copilot/skills/`, für [Claude Code](https://code.claude.com/docs/en/skills) unter `~/.claude/skills/`, für [Codex](https://developers.openai.com/codex/skills/) unter `~/.agents/skills/`.
+- **Vom Agenten installieren lassen:** Bitte ihn, Skill und Referenzen aus demselben Commit zu lesen, sein persönliches Skill-Verzeichnis zu ermitteln, Anpassungen zu bewahren und die installierten Referenzen zu prüfen. Keine ungeprüften Installer ausführen.
+- **Weitere Clients:** Das Repo folgt dem [Agent-Skills-Standard](https://agentskills.io/specification). Hinweise zum Import und Aufruf findest du etwa in der [Cursor-Dokumentation](https://cursor.com/docs/agent/prompting) oder beim jeweiligen Client. Dateizugriff und Bildgenerierung hängen von den aktivierten Werkzeugen ab, nicht vom Skill-Format.
+- **Aktualisieren oder entfernen:** Die [Installer-Anleitung](scripts/README.md) erklärt Installationsziele, Sicherungskopien, Updates und den Schutz geänderter Dateien bei der Deinstallation.
+
+</details>
+
+## Was passiert mit meinen Daten?
+
+Der Agent wählt belegte Fakten aus freigegebenen Repositories und macht daraus eine anonymisierte Szenenbeschreibung. Private Diffs, Namen und interne URLs gehören nicht in den Bildprompt. Private oder Organisationsdaten bleiben außen vor, wenn kein sicherer Verarbeitungsweg besteht. Beim Karussell kann die zuvor generierte Folie zusätzlich als Bildreferenz dienen.
+
+Das Projekt betreibt weder ein Backend noch Telemetrie und speichert keine API-Schlüssel. Für deinen Agenten und seine Werkzeuge gelten weiterhin die Bedingungen deines Anbieters. Details: [Datenschutz](PRIVACY.md).
+
+<details>
+<summary>Fehlerbehebung: Skill, Repositories oder Bild fehlen</summary>
+
+- **Aufruf nicht verfügbar?** Prüfe, ob der Ordner `github-wrapped` im persönlichen Skill-Verzeichnis liegt und `SKILL.md` sowie `references/` enthält. Lade die Skills nach Anleitung deines Clients neu.
+- **Nur öffentliche Repositories?** Prüfe Konto, Berechtigungen, Organisationsfreigaben, Pagination und API-Limits. Ein rein öffentliches Ergebnis bedeutet nicht, dass es keine privaten Beiträge gibt.
+- **Kein Bildwerkzeug?** Bei `Render=auto` liefert der Agent stattdessen einen eigenständig nutzbaren Bildprompt. Mit `Render=prompt` forderst du ihn ausdrücklich an.
+
+</details>
+
+[Ein Beispiel beisteuern](examples/README.md#contributing-genuine-results) · [Beitragsrichtlinien](CONTRIBUTING.md) · [GitHub Wrapped unterstützen](https://github.com/sponsors/cbries) · [MIT-Lizenz](LICENSE)
