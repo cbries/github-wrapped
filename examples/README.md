@@ -1,6 +1,22 @@
 # Example gallery
 
-This directory is intentionally a placeholder until genuine examples are available. No mockups or generated sample images are presented as user results.
+## Synthetic style specimens
+
+These rough, AI-generated specimens use the same fictional winter workshop scene to compare all 14 documented visual styles. They are not based on anyone's GitHub activity and are not examples of a personalized GitHub Wrapped result.
+
+| Style | Preview | Style | Preview |
+|---|---|---|---|
+| `3d` | <img src="styles/3d.jpg" width="160" alt="3D miniature workshop"> | `comic` | <img src="styles/comic.jpg" width="160" alt="Comic-style miniature workshop"> |
+| `isometric` | <img src="styles/isometric.jpg" width="160" alt="Isometric miniature workshop"> | `pixel` | <img src="styles/pixel.jpg" width="160" alt="Pixel-art miniature workshop"> |
+| `watercolor` | <img src="styles/watercolor.jpg" width="160" alt="Watercolor miniature workshop"> | `blueprint` | <img src="styles/blueprint.jpg" width="160" alt="Blueprint-style miniature workshop"> |
+| `retro` | <img src="styles/retro.jpg" width="160" alt="Retro-style miniature workshop"> | `cyberpunk` | <img src="styles/cyberpunk.jpg" width="160" alt="Cyberpunk miniature workshop"> |
+| `christmas` | <img src="styles/christmas.jpg" width="160" alt="Christmas miniature workshop"> | `miniature` | <img src="styles/miniature.jpg" width="160" alt="Hand-built miniature workshop"> |
+| `clay` | <img src="styles/clay.jpg" width="160" alt="Clay-style miniature workshop"> | `sketch` | <img src="styles/sketch.jpg" width="160" alt="Sketched miniature workshop"> |
+| `fantasy` | <img src="styles/fantasy.jpg" width="160" alt="Fantasy miniature workshop"> | `steampunk` | <img src="styles/steampunk.jpg" width="160" alt="Steampunk miniature workshop"> |
+
+These samples are visual demonstrations only. Model outputs may contain imperfections and should not be treated as evidence of real projects, events, or features.
+
+## Contributing genuine results
 
 To contribute an example:
 

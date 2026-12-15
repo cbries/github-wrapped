@@ -20,6 +20,7 @@ Entwirf eine durchgehende Architektur mit wiederkehrenden Materialien und konsis
 
 - 16:9: Der Weg startet links oben im Januar, schwingt links vorne durch den Frühling, steigt in der Mitte über eine sonnige Brücke, schlängelt sich rechts hinten durch das Herbstlaub und endet rechts vorne am Jahresziel. Halte den mittleren Bogen offen, damit keine Figur die Route verdeckt.
 - 4:5: Baue eine hohe, aufgeschnittene Hangstadt. Oben beginnt die Fahrt. Über Serpentinen und einen gläsernen Lastenaufzug wandert sie durch die Jahreszeiten nach unten. Die vordere untere Werkbank trägt die Schlusspointe. Vermeide übereinander gestapelte Comicstreifen.
+- Karussell (`Output=carousel`, `Share=linkedin`): Siehe „Karussell: ein Panorama in Folien“ weiter unten. Die Route läuft über mehrere nebeneinanderliegende 4:5-Folien von links nach rechts und wird beim Wischen abgefahren.
 - 1:1: Lege die Route im Uhrzeigersinn um eine zentrale Werkstatt. Anfang und Ende liegen räumlich nahe beieinander. Eine kleine Brücke trennt den frischen Start von der sichtbar umgebauten Maschine am Ziel.
 
 Zeige den Wandel auch zwischen den Schauplätzen. Ein Eiszapfen tropft in eine Pfütze, die in einen Bach mündet. Aus dem Bach wird ein sommerlicher Kühlkanal. Im Herbst stauen sich Blätter an seinem Rechen. Am Jahresende trägt das Eis die Spuren eines winzigen Schlittens. Übernimm dieses Motiv nur, wenn Wasser zur Welt passt. Alternativ verändert sich entlang der Route derselbe Baumtyp, das Dachmaterial oder die Kleidung der Helfer. Behalte eine gemeinsame Lichtquelle. Schnee reflektiert kühles Blau, Blüten setzen helle Farbtupfer, Sommerflächen leuchten in Honiggelb, Herbstlaub in Kupfer, Dezemberfenster in warmem Bernstein.
@@ -68,6 +69,19 @@ Die folgenden Regieideen sind Auswahlmaterial. Verwende nur Motive, die sich mit
 Baue nach Möglichkeit eine dreistufige visuelle Anekdote ein. Zuerst wird ein Gegenstand beiläufig eingeführt. Dann gerät er in eine absurde Situation. Am Ende ist gerade seine seltsame Eigenschaft nützlich. Zeige in jeder Phase dasselbe unverwechselbare Merkmal. Beispiel: Ein schiefer Karton klemmt am Einlass, benutzt die Sommerbrücke als Rampe und passt am Ende exakt unter das wackelnde Bein der Prüfmaschine. Diese Handlung ist eine Metapher. Behaupte keine konkrete Fehlerbehebung, falls sie unbelegt ist.
 
 Verstecke zusätzlich genau ein anderes Suchobjekt mit eindeutiger Silhouette und auffälliger Farbkombination. Es sitzt teils verdeckt, aber erkennbar an einer plausiblen Stelle. Beispiel: eine gelbe Gummiente mit violetten Ohrenschützern im Führerhaus eines Krans. Vermeide Kopien dieses Suchobjekts im Running Gag. Gib den Figuren individuelle Reaktionen: eine hebt bloß eine Augenbraue, eine macht heimlich ein Foto, eine hält schon den passenden Schraubenschlüssel hin. Jede Nebenhandlung soll auf etwas in der Nähe reagieren.
+
+#### Karussell: ein Panorama in Folien
+
+Diese Regeln gelten für `Output=carousel` und `Share=linkedin` mit Motiv=wimmelbild. Technische Maße, Nahtstellen, Rendern und Zusammensetzen stehen in [social-sharing.md](social-sharing.md). Das Karussell ist kein größeres Bild in Kacheln und kein Zuschnitt, sondern eine einzige durchgehende Welt, die beim Wischen von links nach rechts abgefahren wird. Jede Folie ist ein eigenes, vollständig gerendertes Bild und hat damit volle Detailtiefe.
+
+- **Zeitleiste:** Teile den abgedeckten Zeitraum chronologisch auf die Folien auf, bei vier Folien nach Quartalen. Die Jahreszeit wechselt innerhalb einer Folie langsam und an jeder Nahtstelle fließend. Bei Jahreszeiten=nein bleibt nur die Route und das Wetter ist überall gleich. Zeige keine künftigen Jahreszeiten als bereits erlebt.
+- **Jede Folie ein Bild für sich:** Eine große Pointe als Blickfang, zwei bis drei Mini-Szenen mit Figur, Gegenstand und Folge, ruhige Flächen. Sie muss auch allein im Feed verständlich sein. Die Hauptfigur mit demselben Aussehen und Farbakzent erscheint in jeder Folie, nie am Rand.
+- **Folie 1 ist das Titelbild im Feed:** Sie trägt das Jahresschild als Tor, durch das der rote Faden fährt, die Hauptfigur und einen großen Gag. Auf allen anderen Folien steht keine Schrift.
+- **Die Folge trägt die Geschichte:** Die drei Phasen des Running Gags liegen in der ersten, einer mittleren und der letzten Folie. Das Suchobjekt sitzt auf genau einer mittleren Folie. Die letzte Folie bringt die Schlusspointe und den Ausblick und schließt den Weg ab, etwa mit einem Ziel, in das der rote Faden mündet.
+- **Wischen statt Zoomen:** Die großen Blickfänge stehen in der Mitte der Folie und füllen sie. Detail entsteht durch die Anzahl der Folien, nicht durch Verkleinern.
+- **Nahtstellen sind gemeinsame Orte:** Am rechten Rand von Folie k und am linken Rand von Folie k+1 steht derselbe Satz: dieselbe Schiene auf derselben Höhe, derselbe Boden, dieselbe Übergangsjahreszeit, nichts Wichtiges am Rand. Schreibe jeden Satz einmal und füge ihn in beide Prompts wortgleich ein.
+
+Formuliere für jede Folie eine eigene, vollständige Bildanweisung nach der Struktur der folgenden Ausarbeitung: erst die wortgleiche Weltbibel, dann Komposition und Route dieser Folie von links nach rechts, die Miniaturen dieser Folie, die Nahtstellensätze und knappe Ausschlüsse. Eine Folie nennt keine Inhalte anderer Folien. Der Aufruf erfolgt nacheinander, jede Folie nach der vorigen.
 
 #### Verbindliche Ausarbeitung des tatsächlichen Bildprompts
 

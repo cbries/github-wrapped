@@ -11,6 +11,7 @@ Notable changes to GitHub Wrapped are documented here. This project follows [Sem
 - English and German quick-start documentation.
 - Privacy, contribution, security, and example-submission guidance.
 - Repository validation and isolated installer tests.
+- LinkedIn sharing: `Share=linkedin` and `Output=carousel` (`Slides=2..6`, default 4) render the year as a left-to-right panorama in separately rendered 4:5 slides with matching seams and assemble a swipeable PDF locally; `Slides=1` gives one 4:5 image. The skill also checks the master at 400 px wide for mobile legibility.
 
 ### Security
 

@@ -93,7 +93,7 @@ Installers are optional, make no shell-profile changes, and never require elevat
 
 ## Example gallery
 
-No example artwork is published yet. The [`examples/`](examples/) folder explains how to contribute genuine, permission-cleared results; it intentionally contains no invented previews.
+The [`examples/`](examples/) gallery includes synthetic style specimens—not personalized GitHub Wrapped results—and explains how to contribute genuine, permission-cleared work.
 
 ## How it works
 
@@ -130,11 +130,19 @@ Examples (aliases are accepted):
 /github-wrapped 2026 Scope=all Style=3d Format=16:9
 /github-wrapped 2026 Scope=org Organizations=org-a,org-b Exclude=org-a/demo
 /github-wrapped 2026 Scope=workspace Style=comic Seasons=false
+/github-wrapped 2026 Share=linkedin
+/github-wrapped 2026 Output=carousel Slides=5
 ```
 
 Defaults are the current calendar year through today, all authorized repositories, a 3D hidden-object world, 16:9, high detail, seasons and humor enabled, strict privacy, and automatic language/render/output selection. Every option is optional; German and English names are accepted.
 
-See [the skill](SKILL.md) and its linked references for the full option set and supported styles, including comic, isometric, pixel, watercolor, blueprint, retro, cyberpunk, miniature, clay, sketch, fantasy, and steampunk. Changing the style preserves the underlying story.
+See [the skill](SKILL.md) and its linked references for the full option set and all 14 supported styles: 3d, comic, isometric, pixel, watercolor, blueprint, retro, cyberpunk, christmas, miniature, clay, sketch, fantasy, and steampunk. Changing the style preserves the underlying story.
+
+### Sharing on LinkedIn
+
+A 16:9 hidden-object world shrinks to a small card in the LinkedIn feed: the route, year sign, and big gags survive, but small scenes and the hidden object do not. For a swipeable post, `Share=linkedin` (or `Output=carousel`) tells the year as a left-to-right panorama instead: `Slides` (default 4, one per quarter) separately rendered 4:5 slides along one continuous route, assembled into a PDF at 1080 × 1350 px per page. It is not a zoomed picture cut into tiles. `Slides=1` gives one single 4:5 image.
+
+A LinkedIn carousel is a PDF uploaded as a document post; no special feature is needed. The panorama uses one image call per slide, which can consume more AI credits than a single image. The skill never posts anything. Details, limits, and sources: [social sharing](references/social-sharing.md).
 
 ## Privacy
 

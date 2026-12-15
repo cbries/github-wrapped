@@ -63,6 +63,7 @@ for relative in (
     "references/image-generation.md",
     "references/privacy.md",
     "references/seasonal-scenes.md",
+    "references/social-sharing.md",
     "references/storytelling.md",
     "references/visual-styles.md",
     "references/visual-metaphors.md",

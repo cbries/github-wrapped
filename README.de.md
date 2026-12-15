@@ -78,7 +78,7 @@ Die Installer sind optional, ändern keine Shell-Profile und benötigen keine er
 
 ## Beispielgalerie
 
-Noch wurden keine Beispielgrafiken veröffentlicht. Der Ordner [`examples/`](examples/) beschreibt, wie echte und freigegebene Ergebnisse beigesteuert werden können. Er enthält absichtlich keine erfundenen Vorschauen.
+Die Galerie in [`examples/`](examples/) enthält synthetische Stilproben, keine personalisierten GitHub-Wrapped-Ergebnisse, und erklärt, wie echte, freigegebene Arbeiten beigesteuert werden können.
 
 ## Ablauf
 
@@ -113,11 +113,19 @@ Unterstützte Skill-Verzeichnisse und Syntax können sich ändern. Bitte die akt
 /github-wrapped 2026 Scope=all Style=3d Format=16:9
 /github-wrapped 2026 Scope=org Organizations=org-a,org-b Exclude=org-a/demo
 /github-wrapped 2026 Scope=workspace Style=comic Seasons=false
+/github-wrapped 2026 Share=linkedin
+/github-wrapped 2026 Output=carousel Slides=5
 ```
 
 Standardmäßig gilt das aktuelle Kalenderjahr bis heute, alle autorisierten Repositories, eine 3D-Wimmelbildwelt im Format 16:9, hoher Detailgrad, aktivierte Jahreszeiten und Humor, strikter Datenschutz sowie automatische Sprach-, Render- und Ausgabewahl. Alle Parameter sind optional; deutsche und englische Namen werden verstanden.
 
-Alle Optionen und Stile – darunter Comic, Isometrie, Pixel, Aquarell, Blueprint, Retro, Cyberpunk, Miniatur, Knetmasse, Skizze, Fantasy und Steampunk – stehen in der [SKILL.md](SKILL.md) und den verlinkten Referenzen. Beim Stilwechsel bleibt die Geschichte erhalten.
+Alle Optionen und 14 Stile – 3D, Comic, Isometrie, Pixel, Aquarell, Blueprint, Retro, Cyberpunk, Weihnachten, Miniatur, Knetmasse, Skizze, Fantasy und Steampunk – stehen in der [SKILL.md](SKILL.md) und den verlinkten Referenzen. Beim Stilwechsel bleibt die Geschichte erhalten.
+
+### Teilen auf LinkedIn
+
+Ein Wimmelbild im Format 16:9 wird im LinkedIn-Feed zur kleinen Karte: Route, Jahresschild und die großen Pointen bleiben erkennbar, kleine Szenen und das Suchobjekt nicht. Für einen wischbaren Beitrag erzählt `Share=linkedin` (oder `Output=carousel` bzw. `Karussell`) das Jahr deshalb als Panorama von links nach rechts: `Slides` (Standard 4, eine je Quartal) einzeln gerenderte 4:5-Folien entlang einer durchgehenden Route, zusammengesetzt zu einem PDF mit 1080 × 1350 px je Seite. Es ist kein hineingezoomtes Bild in Kacheln. `Slides=1` liefert ein einzelnes 4:5-Bild.
+
+Ein LinkedIn-Karussell ist ein als Dokument-Beitrag hochgeladenes PDF; eine Sonderfunktion ist nicht nötig. Das Panorama braucht einen Bildaufruf je Folie und kann daher mehr AI-Credits verbrauchen als ein einzelnes Bild. Der Skill veröffentlicht nie etwas. Details, Grenzen und Quellen: [Social Sharing](references/social-sharing.md).
 
 ## Datenschutz
 
