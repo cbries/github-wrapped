@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub Wrapped"
+  short_description: "Turn your GitHub year into an illustrated story"
+  default_prompt: "Create my GitHub Wrapped for the current year from all repositories I am authorized to analyze, including private and organization repositories only when they can be processed safely. Follow the skill's privacy safeguards."
+policy:
+  allow_implicit_invocation: false

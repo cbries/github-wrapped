@@ -1,0 +1,7 @@
+# Generated GitHub Wrapped artwork and prompts
+github-wrapped-*-image-prompt.md
+GitHub-Wrapped/
+
+# Local test and installer artifacts
+.github-wrapped-install.*
+*.backup-*
