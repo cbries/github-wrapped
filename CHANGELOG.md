@@ -2,6 +2,12 @@
 
 Notable changes to GitHub Wrapped are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Carousel slides are self-contained scenes without pipes, roads or other linear objects crossing page edges; visual checks flag any remaining edge problems.
+
 ## [1.0.0] - 2026-12-15
 
 ### Added
