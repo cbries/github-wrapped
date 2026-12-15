@@ -130,6 +130,8 @@ Ein Wimmelbild im Format 16:9 wird im LinkedIn-Feed zur kleinen Karte: Route, Ja
 
 Ein LinkedIn-Karussell ist ein als Dokument-Beitrag hochgeladenes PDF; eine Sonderfunktion ist nicht nötig. Das Panorama braucht einen Bildaufruf je Folie und kann daher mehr AI-Credits verbrauchen als ein einzelnes Bild. Der Skill veröffentlicht nie etwas. Details, Grenzen und Quellen: [Social Sharing](references/social-sharing.md).
 
+Dazu liefert der Skill einen kopierfertigen LinkedIn-Post mit Hashtags und einem Hinweis auf KI-generierte Bilder. Er prüft jede Karussell-Naht auf Position und Richtung; unabhängig generierte Folien können diese Prüfung dennoch verfehlen und werden dann als Entwurf statt als nahtlos ausgewiesen.
+
 ## Datenschutz
 
 Dieses Projekt hat weder Benutzerkonto, Backend, Telemetrie, Analytics noch einen eigenen Netzwerkdienst. Es speichert keine API-Schlüssel. Repository-Daten unterliegen den Verarbeitungsbedingungen deines AI-Anbieters und der verwendeten Werkzeuge; Cloud-Inferenz kann Prompts an den Anbieter übermitteln. Private und Organisationsdaten dürfen nur verarbeitet werden, wenn deine Umgebung dies erlaubt und einen sicheren Weg bereitstellt. Details stehen in [PRIVACY.md](PRIVACY.md). Es wird keine pauschale Rechts- oder DSGVO-Konformität zugesichert.
@@ -154,6 +156,10 @@ Bildgenerierung kann kostenpflichtige AI-Credits verbrauchen oder den Limits dei
 ## Mitwirken
 
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Bitte keine privaten Daten, Kundendetails oder nicht freigegebene Bilder einreichen.
+
+## Sponsoring
+
+Wenn dir dein illustrierter Jahresrückblick gefällt, kannst du [das Projekt über GitHub Sponsors unterstützen](https://github.com/sponsors/cbries).
 
 ## Lizenz
 

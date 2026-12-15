@@ -147,6 +147,8 @@ A 16:9 hidden-object world shrinks to a small card in the LinkedIn feed: the rou
 
 A LinkedIn carousel is a PDF uploaded as a document post; no special feature is needed. The panorama uses one image call per slide, which can consume more AI credits than a single image. The skill never posts anything. Details, limits, and sources: [social sharing](references/social-sharing.md).
 
+The skill also supplies a copy-ready LinkedIn post with hashtags and an AI-image disclosure. It checks each carousel seam for position and direction; independently generated panels may still fail that check and are then identified as a draft rather than described as seamless.
+
 ## Privacy
 
 This project has no account system, backend, telemetry, analytics, or project-operated network service. It does not store API keys. Repository data stays subject to the permissions and processing terms of your AI provider and enabled tools; cloud inference may send prompts to that provider. Private and organization data must not be used unless the environment permits it and provides a safe processing path. Review [PRIVACY.md](PRIVACY.md) before use. No blanket legal or GDPR compliance guarantee is made.
@@ -171,6 +173,10 @@ Image generation may consume paid AI credits or be subject to your provider's pl
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Please do not submit private data, customer information, or artwork without permission.
+
+## Sponsoring
+
+If GitHub Wrapped made your year in code a little more fun, you can [support the project on GitHub Sponsors](https://github.com/sponsors/cbries).
 
 ## License
 
