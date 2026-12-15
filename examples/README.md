@@ -16,6 +16,19 @@ These rough, AI-generated specimens use the same fictional winter workshop scene
 
 These samples are visual demonstrations only. Model outputs may contain imperfections and should not be treated as evidence of real projects, events, or features.
 
+## Synthetic theme worlds
+
+The theme changes the metaphorical setting; it does not change the visual style or invent events. All samples below use a similar 3D miniature rendering style so the different worlds are easy to compare. They are fictional concept previews, not personalized year-in-review results.
+
+![Quick comparison of the workshop, space, city, garden, harbor, fantasy expedition, and creative campus themes](themes/overview.jpg)
+
+| Theme | Preview | Theme | Preview |
+|---|---|---|---|
+| `workshop` | <img src="styles/3d.jpg" width="160" alt="Workshop-world style specimen"> | `space` | <img src="themes/space.jpg" width="160" alt="Miniature space exploration world"> |
+| `city` | <img src="themes/city.jpg" width="160" alt="Connected miniature city world"> | `garden` | <img src="themes/garden.jpg" width="160" alt="Miniature garden ecosystem"> |
+| `harbor` | <img src="themes/harbor.jpg" width="160" alt="Miniature ocean harbor world"> | `fantasy-expedition` | <img src="themes/fantasy-expedition.jpg" width="160" alt="Fantasy expedition across floating islands"> |
+| `creative-campus` | <img src="themes/creative-campus.jpg" width="160" alt="Creative campus miniature world"> | `auto` | Selects a fitting world from verified, anonymized themes; defaults to workshop if unclear. |
+
 ## Contributing genuine results
 
 To contribute an example:

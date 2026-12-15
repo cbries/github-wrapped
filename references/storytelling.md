@@ -2,6 +2,12 @@
 
 ## 3 · Art Direction
 
+### Themenwelt
+
+`Theme=auto` wählt eine passende Bildwelt anhand der belegten, anonymisierten Themen; ohne klaren Hinweis bleibt die Werkstattwelt der sichere Standard. Auf Wunsch sind die Themen `workshop`, `space`, `city`, `garden`, `harbor`, `fantasy-expedition` und `creative-campus` verfügbar. `Thema` ist der deutsche Alias. Sie verändern Schauplatz, Requisiten und visuelle Metaphern, nicht den gewählten `Style`, die Chronologie oder den belegten technischen Kern. Eine Welt darf keine unbelegten Projekte, Erfolge, Branchen, Kunden, Arbeitgeber oder persönlichen Lebensabschnitte suggerieren. Bei Unsicherheit nur die Kulisse wechseln und die Handlung abstrakt halten.
+
+Für einen schnellen visuellen Vergleich siehe die synthetischen [Themenbeispiele](../examples/README.md#synthetic-theme-worlds). Sie dienen nur als Bildwelt-Inspiration, nicht als Vorlagen für Fakten aus echten Jahresrückblicken.
+
 ### Motiv=wimmelbild (Standard)
 
 Zeichne ein detailreiches, humorvolles Suchbild über das ganze Jahr. Eine einzige begehbare Welt aus erhöhter isometrischer Dreiviertelansicht, randfüllend und bis in den Hintergrund scharf. Im kleinen Vorschaubild liest man eine klare Silhouette und einen großen visuellen Witz. Beim Hineinzoomen entdeckt man immer neue kleine Geschichten. Keine riesige Zentralfigur, kein Raster, keine Panels, keine isolierten Inseln.

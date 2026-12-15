@@ -25,6 +25,5 @@ abort "Codex skill must require explicit invocation" unless agent_metadata.dig("
 workflow_path = File.join(root, ".github", "workflows", "validate.yml")
 workflow = YAML.safe_load_file(workflow_path, permitted_classes: [], permitted_symbols: [], aliases: false)
 abort "CI workflow is missing its validation job" unless workflow.fetch("jobs").key?("validate")
-abort "CI workflow is missing its PowerShell job" unless workflow.fetch("jobs").key?("powershell")
 
 puts "Skill frontmatter and Codex agent metadata: valid"

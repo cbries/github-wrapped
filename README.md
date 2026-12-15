@@ -130,6 +130,7 @@ Examples (aliases are accepted):
 /github-wrapped 2026 Scope=all Style=3d Format=16:9
 /github-wrapped 2026 Scope=org Organizations=org-a,org-b Exclude=org-a/demo
 /github-wrapped 2026 Scope=workspace Style=comic Seasons=false
+/github-wrapped 2026 Theme=space Style=3d
 /github-wrapped 2026 Share=linkedin
 /github-wrapped 2026 Output=carousel Slides=5
 ```
@@ -137,6 +138,8 @@ Examples (aliases are accepted):
 Defaults are the current calendar year through today, all authorized repositories, a 3D hidden-object world, 16:9, high detail, seasons and humor enabled, strict privacy, and automatic language/render/output selection. Every option is optional; German and English names are accepted.
 
 See [the skill](SKILL.md) and its linked references for the full option set and all 14 supported styles: 3d, comic, isometric, pixel, watercolor, blueprint, retro, cyberpunk, christmas, miniature, clay, sketch, fantasy, and steampunk. Changing the style preserves the underlying story.
+
+Choose a separate `Theme` for the story world: `workshop`, `space`, `city`, `garden`, `harbor`, `fantasy-expedition`, or `creative-campus`; `Theme=auto` selects a fitting setting from verified themes. Theme changes the metaphorical setting, not the visual style or evidence. See the [synthetic theme previews](examples/README.md#synthetic-theme-worlds).
 
 ### Sharing on LinkedIn
 

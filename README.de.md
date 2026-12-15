@@ -113,6 +113,7 @@ Unterstützte Skill-Verzeichnisse und Syntax können sich ändern. Bitte die akt
 /github-wrapped 2026 Scope=all Style=3d Format=16:9
 /github-wrapped 2026 Scope=org Organizations=org-a,org-b Exclude=org-a/demo
 /github-wrapped 2026 Scope=workspace Style=comic Seasons=false
+/github-wrapped 2026 Thema=space Stil=3d
 /github-wrapped 2026 Share=linkedin
 /github-wrapped 2026 Output=carousel Slides=5
 ```
@@ -120,6 +121,8 @@ Unterstützte Skill-Verzeichnisse und Syntax können sich ändern. Bitte die akt
 Standardmäßig gilt das aktuelle Kalenderjahr bis heute, alle autorisierten Repositories, eine 3D-Wimmelbildwelt im Format 16:9, hoher Detailgrad, aktivierte Jahreszeiten und Humor, strikter Datenschutz sowie automatische Sprach-, Render- und Ausgabewahl. Alle Parameter sind optional; deutsche und englische Namen werden verstanden.
 
 Alle Optionen und 14 Stile – 3D, Comic, Isometrie, Pixel, Aquarell, Blueprint, Retro, Cyberpunk, Weihnachten, Miniatur, Knetmasse, Skizze, Fantasy und Steampunk – stehen in der [SKILL.md](SKILL.md) und den verlinkten Referenzen. Beim Stilwechsel bleibt die Geschichte erhalten.
+
+Mit `Thema` lässt sich die Bildwelt getrennt vom Stil wählen: `workshop`, `space`, `city`, `garden`, `harbor`, `fantasy-expedition` oder `creative-campus`; `auto` wählt anhand belegter Themen eine passende Kulisse. Das Thema ändert nicht den Zeichenstil oder die Fakten. Eine [Schnellansicht der synthetischen Themenbeispiele](examples/README.md#synthetic-theme-worlds) zeigt die Möglichkeiten.
 
 ### Teilen auf LinkedIn
 

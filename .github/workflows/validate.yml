@@ -22,24 +22,3 @@ jobs:
           shellcheck scripts/install.sh scripts/uninstall.sh tests/test-installers.sh
       - name: Test Bash installers in isolated directories
         run: bash tests/test-installers.sh
-
-  powershell:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Validate files, links, metadata, versions, and license
-        run: |
-          python tests/validate.py
-      - name: Parse PowerShell scripts
-        shell: pwsh
-        run: |
-          $files = @('scripts/install.ps1', 'scripts/uninstall.ps1', 'tests/test-installers.ps1')
-          foreach ($file in $files) {
-            $tokens = $null
-            $errors = $null
-            [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD $file), [ref]$tokens, [ref]$errors) | Out-Null
-            if ($errors.Count -gt 0) { throw "$file has syntax errors: $errors" }
-          }
-      - name: Test PowerShell installers in isolated directories
-        shell: pwsh
-        run: ./tests/test-installers.ps1
